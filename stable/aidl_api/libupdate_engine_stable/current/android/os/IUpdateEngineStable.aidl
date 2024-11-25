@@ -40,4 +40,6 @@ interface IUpdateEngineStable {
   boolean bind(android.os.IUpdateEngineStableCallback callback);
   /* @hide */
   boolean unbind(android.os.IUpdateEngineStableCallback callback);
+  /* @hide */
+  void triggerPostinstall(in String partition);
 }
